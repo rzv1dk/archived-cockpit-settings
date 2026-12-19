@@ -1,3 +1,5 @@
+> **This repository has moved to [rzv1dk/cockpit-updates](https://github.com/rzv1dk/cockpit-updates).** New versions, issues and releases are there. This copy is kept, read-only, so older installs and links still find their way; installing or updating from Cockpit already uses the new repository.
+
 # Updates
 
 Updates (called Settings until 0.8.0, and System before 0.2.7; the repository and its server names were cockpit-settings until 0.12.0, which moves them over by itself and leaves a page that sends old /cockpit-settings links here) is a local Cockpit plugin for Debian and Ubuntu package patching and for managing the other Cockpit plugins. It is independent of Cloud Sync and Storage Console, but uses their layout and colors.
